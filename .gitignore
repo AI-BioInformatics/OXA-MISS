@@ -1,0 +1,244 @@
+bash.sh
+.idea
+.vscode
+.ivy
+old_slurm
+results/*
+wandb
+slurm_out
+data
+dataset/*
+slurm_templates
+csv_results/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+config/*
+grid_search/*
+config/datasets/*Decider*
+config/all_experiments
+# pyenv
+#   For a library or package, you might want to ignore these files since the code is
+#   intended to run in multiple environments; otherwise, check them in:
+# .python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# poetry
+#   Similar to Pipfile.lock, it is generally recommended to include poetry.lock in version control.
+#   This is especially recommended for binary packages to ensure reproducibility, and is more
+#   commonly ignored for libraries.
+#   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
+#poetry.lock
+
+# pdm
+#   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
+#pdm.lock
+#   pdm stores project-wide configurations in .pdm.toml, but it is recommended to not include it
+#   in version control.
+#   https://pdm.fming.dev/latest/usage/project/#working-with-version-control
+.pdm.toml
+.pdm-python
+.pdm-build/
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+#  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
+#  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
+#  and can be added to the global gitignore or merged into this file.  For a more nuclear
+#  option (not recommended) you can uncomment the following to ignore the entire idea folder.
+#.idea/
+MUSE_runs_mapping_withseed.csv
+MUSE_TS.csv
+runs_mapping_MUSE_withseed.csv
+titans_req_filtered.txt
+runs_mapping_withseed_ovary.csv
+runs_mapping_withseed.csv
+runs_mapping.csv
+runs_mapping_MUSE.csv
+chemorefractory_TS.csv
+titans_req_filtered.txt
+experiments/test_results_csv/*
+dataloader/dataset/*
+titans_req_filtered.txt
+demo/*old*
+main_dev.py
+experiments/chart_results.csv
+splits/loo_remaining
+splits/Treatment_Response
+splits/TITAN*
+
+
+demo_test
+demo_test/*
+demo_test/checkpoints_KIRC
+demo_training/*
+stats/patches_all_tissues.txt
+stats/patches.txt
+utils/create_missingmodalitiestables_chemorefractory.py
+utils/missing_mod/*
+config/datasets/*
+
+.claudeignore
+dataset_old
+
+
+*.sh
+grid_search/run_grid_search.sh
+dataloader/dataset_updated_*
+dataloader/dataset_updated/audit
+docs
+CLAUDE.md
+
+# Generated data: splits and updated label files
+splits/**/*.csv
+dataloader/dataset_updated/
+
+# DECIDER data: never in git
+/splits/Slides_Treatment_Response
+/splits/TITAN_T_chemorefractory_V_chemorefractory
+/splits/Treatment_Response
+/splits/loo
+/splits/loo_remaining
+/splits/k_10/Treatment_Response/chemorefractory
+/splits/k_3/Survival
+/splits/k_3/Treatment_Response/NACT_interval
+/splits/k_3/Treatment_Response/NACT_primary
+/splits/k_3/Treatment_Response/chemorefractory
+/splits/k_5/Survival/NACT_interval
+/splits/k_5/Survival/NACT_primary
+/splits/k_5/Survival/PDS
+/splits/k_5/Survival/chemorefractory
+/splits/k_5/Treatment_Response/NACT_interval
+/splits/k_5/Treatment_Response/NACT_primary
+/splits/k_5/Treatment_Response/OLD_unfiltered_PFI_decider
+/splits/k_5/Treatment_Response/chemorefractory
+/utils/missing_mod/PDS_missing_modality_table.csv
